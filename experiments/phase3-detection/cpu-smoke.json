@@ -1,0 +1,44 @@
+{
+  "kind": "load_and_forward_smoke",
+  "device": "cpu",
+  "manifest_sha256": "567658b597e7ed0f8f03711bec3646fdf69ae55de699d3316bc4c9137c0e958d",
+  "checkpoint_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "images": [
+    {
+      "image": "crazing_109.jpg",
+      "annotation_boxes": 3,
+      "output_boxes": 0
+    },
+    {
+      "image": "inclusion_100.jpg",
+      "annotation_boxes": 1,
+      "output_boxes": 0
+    },
+    {
+      "image": "patches_10.jpg",
+      "annotation_boxes": 2,
+      "output_boxes": 0
+    },
+    {
+      "image": "pitted_surface_112.jpg",
+      "annotation_boxes": 4,
+      "output_boxes": 0
+    },
+    {
+      "image": "rolled-in_scale_106.jpg",
+      "annotation_boxes": 2,
+      "output_boxes": 0
+    },
+    {
+      "image": "scratches_105.jpg",
+      "annotation_boxes": 1,
+      "output_boxes": 0
+    }
+  ],
+  "weights_task": "detect",
+  "finite_raw_head_shape": [
+    6,
+    84,
+    1029
+  ]
+}

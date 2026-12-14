@@ -1,0 +1,49 @@
+{
+  "dataset": "NEU-DET",
+  "mode": "full",
+  "model": "YOLO11n",
+  "manifest_sha256": "567658b597e7ed0f8f03711bec3646fdf69ae55de699d3316bc4c9137c0e958d",
+  "initial_weights_sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+  "best_checkpoint_sha256": "de0e5df3c032207e69b63d377d2e5c30398ce24ba60771e31044aec8d99bfe99",
+  "training_seconds": 311.11646180000025,
+  "parameters": 2606098,
+  "ultralytics": "8.4.215",
+  "environment": {
+    "python": "3.11.18",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "machine": "AMD64",
+    "cpu_threads": 4,
+    "device": "cuda",
+    "available_devices": {
+      "cuda": true,
+      "mps": false,
+      "cpu": true
+    },
+    "torch_cuda_build": "12.6",
+    "cuda_device": "NVIDIA GeForce GTX 1660 Ti",
+    "deterministic_algorithms": false,
+    "packages": {
+      "torch": "2.14.1+cu126",
+      "torchvision": "0.29.1+cu126",
+      "numpy": "2.4.6",
+      "pillow": "13.0.0",
+      "PyYAML": "6.0.3",
+      "matplotlib": "3.10.8"
+    }
+  },
+  "config": {
+    "epochs": 32,
+    "imgsz": 224,
+    "batch": 16,
+    "workers": 0,
+    "seed": 42,
+    "patience": 8,
+    "deterministic": true,
+    "amp": false,
+    "optimizer": "AdamW",
+    "lr0": 0.002,
+    "lrf": 0.1,
+    "weight_decay": 0.0005,
+    "close_mosaic": 5
+  }
+}

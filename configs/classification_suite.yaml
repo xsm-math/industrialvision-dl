@@ -1,0 +1,35 @@
+seeds: [42, 123, 2027]
+reference_seed: 42
+base:
+  device: auto
+  cpu_threads: 4
+  num_workers: 0
+  deterministic: true
+  data_root: data/raw/NEU-CLS
+  manifest: experiments/splits/neu_cls_seed42.csv
+  image_size: 96
+  augment: true
+  brightness_jitter: 0.15
+  dropout: 0.15
+  batch_size: 32
+  epochs: 14
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  scheduler_patience: 1
+  scheduler_factor: 0.5
+  early_stopping_patience: 4
+variants:
+  cnn:
+    architecture: simple_cnn
+  resnet-frozen:
+    architecture: resnet18_frozen
+  resnet-finetune:
+    architecture: resnet18_finetune
+    backbone_lr: 0.0002
+  resnet-finetune-low-lr:
+    architecture: resnet18_finetune
+    backbone_lr: 0.00005
+  resnet-finetune-noaug:
+    architecture: resnet18_finetune
+    backbone_lr: 0.0002
+    augment: false

@@ -1,0 +1,139 @@
+{
+  "confidence": 0.25,
+  "nms_iou": 0.7,
+  "match_iou": 0.5,
+  "counts": {
+    "images": 270,
+    "false_positive": 247,
+    "false_negative": 212,
+    "matched": 402
+  },
+  "examples": [
+    {
+      "kind": "false-positive",
+      "source": "scratches_294.jpg",
+      "file": "false-positive-scratches_294.png",
+      "false_positive": 8,
+      "false_negative": 0
+    },
+    {
+      "kind": "false-positive",
+      "source": "patches_199.jpg",
+      "file": "false-positive-patches_199.png",
+      "false_positive": 5,
+      "false_negative": 2
+    },
+    {
+      "kind": "false-positive",
+      "source": "patches_21.jpg",
+      "file": "false-positive-patches_21.png",
+      "false_positive": 5,
+      "false_negative": 1
+    },
+    {
+      "kind": "false-positive",
+      "source": "patches_74.jpg",
+      "file": "false-positive-patches_74.png",
+      "false_positive": 5,
+      "false_negative": 0
+    },
+    {
+      "kind": "false-positive",
+      "source": "scratches_224.jpg",
+      "file": "false-positive-scratches_224.png",
+      "false_positive": 5,
+      "false_negative": 2
+    },
+    {
+      "kind": "false-positive",
+      "source": "scratches_241.jpg",
+      "file": "false-positive-scratches_241.png",
+      "false_positive": 5,
+      "false_negative": 0
+    },
+    {
+      "kind": "false-negative",
+      "source": "crazing_119.jpg",
+      "file": "false-negative-crazing_119.png",
+      "false_positive": 0,
+      "false_negative": 4
+    },
+    {
+      "kind": "false-negative",
+      "source": "crazing_190.jpg",
+      "file": "false-negative-crazing_190.png",
+      "false_positive": 0,
+      "false_negative": 4
+    },
+    {
+      "kind": "false-negative",
+      "source": "inclusion_130.jpg",
+      "file": "false-negative-inclusion_130.png",
+      "false_positive": 1,
+      "false_negative": 4
+    },
+    {
+      "kind": "false-negative",
+      "source": "crazing_11.jpg",
+      "file": "false-negative-crazing_11.png",
+      "false_positive": 0,
+      "false_negative": 3
+    },
+    {
+      "kind": "false-negative",
+      "source": "crazing_112.jpg",
+      "file": "false-negative-crazing_112.png",
+      "false_positive": 0,
+      "false_negative": 3
+    },
+    {
+      "kind": "false-negative",
+      "source": "crazing_156.jpg",
+      "file": "false-negative-crazing_156.png",
+      "false_positive": 0,
+      "false_negative": 3
+    },
+    {
+      "kind": "prediction",
+      "source": "inclusion_132.jpg",
+      "file": "prediction-inclusion.png",
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "kind": "prediction",
+      "source": "patches_109.jpg",
+      "file": "prediction-patches.png",
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "kind": "prediction",
+      "source": "pitted_surface_10.jpg",
+      "file": "prediction-pitted_surface.png",
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "kind": "prediction",
+      "source": "rolled-in_scale_7.jpg",
+      "file": "prediction-rolled_in_scale.png",
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "kind": "prediction",
+      "source": "scratches_101.jpg",
+      "file": "prediction-scratches.png",
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    {
+      "kind": "prediction",
+      "source": "crazing_150.jpg",
+      "file": "prediction-crazing.png",
+      "false_positive": 0,
+      "false_negative": 1
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "dataset": "neu-cls",
+  "device": "cuda",
+  "architecture": "simple_cnn",
+  "initial_weights": "random",
+  "seed": 2027,
+  "manifest_sha256": "ae518639b58202450b779a270560a9cdf7319f3a526e8cf256d199ed2199b113",
+  "train_samples": 1259,
+  "val_samples": 270,
+  "trainable_parameters": 24950,
+  "total_parameters": 24950,
+  "optimizer": "AdamW",
+  "epochs": 14,
+  "max_epochs": 14,
+  "stopped_early": false,
+  "training_seconds": 38.50965879999785,
+  "first_step": {
+    "parameter": "features.0.weight",
+    "gradient_l2": 0.3436606526374817,
+    "update_l2": 0.011999821290373802
+  },
+  "best_epoch": 12,
+  "selection": "highest validation macro_f1, then lowest validation loss, then earliest epoch",
+  "validation": {
+    "samples": 270,
+    "loss": 0.11317627319583186,
+    "accuracy": 0.9740740740740741,
+    "macro_f1": 0.9742556377730797,
+    "per_class": {
+      "crazing": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 45
+      },
+      "inclusion": {
+        "precision": 0.8823529411764706,
+        "recall": 1.0,
+        "f1": 0.9375,
+        "support": 45
+      },
+      "patches": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 45
+      },
+      "pitted_surface": {
+        "precision": 0.9767441860465116,
+        "recall": 0.9333333333333333,
+        "f1": 0.9545454545454546,
+        "support": 45
+      },
+      "rolled_in_scale": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 45
+      },
+      "scratches": {
+        "precision": 1.0,
+        "recall": 0.9111111111111111,
+        "f1": 0.9534883720930233,
+        "support": 45
+      }
+    },
+    "class_names": [
+      "crazing",
+      "inclusion",
+      "patches",
+      "pitted_surface",
+      "rolled_in_scale",
+      "scratches"
+    ],
+    "confusion_matrix": [
+      [
+        45,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        45,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        45,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        42,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        45,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        1,
+        0,
+        41
+      ]
+    ]
+  }
+}

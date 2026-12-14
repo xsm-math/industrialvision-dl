@@ -1,0 +1,7 @@
+{
+  "cpu_threads": 4,
+  "warmup": 20,
+  "iterations": 100,
+  "median_ms": 0.5370999999999999,
+  "p95_ms": 0.71992
+}

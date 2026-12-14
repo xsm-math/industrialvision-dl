@@ -1,0 +1,218 @@
+{
+  "model": {
+    "version": 1,
+    "dataset": "neu-cls",
+    "selected_variant": "resnet-finetune-noaug",
+    "architecture": "resnet18_finetune",
+    "seed": 42,
+    "epoch": 7,
+    "classes": [
+      "crazing",
+      "inclusion",
+      "patches",
+      "pitted_surface",
+      "rolled_in_scale",
+      "scratches"
+    ],
+    "image_size": 96,
+    "channels": 3,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "checkpoint_sha256": "6299c94b76841c47e4a584328abf916f8502516a1704244f385c4be823404768",
+    "model_sha256": "ef372e5f0d156b070f08fe1980bcdf96123a34fe4854e8c9fb6840b3886cc204",
+    "manifest_sha256": "ae518639b58202450b779a270560a9cdf7319f3a526e8cf256d199ed2199b113",
+    "onnx_bytes": 44804727,
+    "pytorch_checkpoint_bytes": 44788043,
+    "opsets": {
+      "ai.onnx": 18
+    }
+  },
+  "parity": {
+    "images": 270,
+    "top1_identical": 270,
+    "max_abs_logit_difference": 1.9073486328125e-05,
+    "max_abs_probability_difference": 1.9073486328125e-06,
+    "atol": 0.0001,
+    "rtol": 0.0001,
+    "test_metrics": {
+      "samples": 270,
+      "loss": 0.006458668423497497,
+      "accuracy": 0.9962962962962963,
+      "macro_f1": 0.9962958389924682,
+      "per_class": {
+        "crazing": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 45
+        },
+        "inclusion": {
+          "precision": 0.9782608695652174,
+          "recall": 1.0,
+          "f1": 0.989010989010989,
+          "support": 45
+        },
+        "patches": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 45
+        },
+        "pitted_surface": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 45
+        },
+        "rolled_in_scale": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 45
+        },
+        "scratches": {
+          "precision": 1.0,
+          "recall": 0.9777777777777777,
+          "f1": 0.9887640449438202,
+          "support": 45
+        }
+      },
+      "class_names": [
+        "crazing",
+        "inclusion",
+        "patches",
+        "pitted_surface",
+        "rolled_in_scale",
+        "scratches"
+      ],
+      "confusion_matrix": [
+        [
+          45,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          45,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          45,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          45,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          45,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          44
+        ]
+      ]
+    }
+  },
+  "cpu_latency": {
+    "cpu_threads": 4,
+    "batch_size": 1,
+    "input_file": "Cr_257.bmp",
+    "pytorch_forward": {
+      "warmup": 20,
+      "iterations": 100,
+      "median_ms": 19.41005,
+      "p95_ms": 24.01193
+    },
+    "ort_forward": {
+      "warmup": 20,
+      "iterations": 100,
+      "median_ms": 3.23515,
+      "p95_ms": 4.01101
+    },
+    "ort_decode_preprocess_forward_and_softmax": {
+      "warmup": 20,
+      "iterations": 100,
+      "median_ms": 4.93275,
+      "p95_ms": 5.30993
+    }
+  },
+  "ort_providers": [
+    "CPUExecutionProvider"
+  ],
+  "environment": {
+    "python": "3.11.18",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "machine": "AMD64",
+    "cpu_threads": 4,
+    "device": "cpu",
+    "available_devices": {
+      "cuda": false,
+      "mps": false,
+      "cpu": true
+    },
+    "torch_cuda_build": null,
+    "cuda_device": null,
+    "deterministic_algorithms": false,
+    "packages": {
+      "torch": "2.14.1+cpu",
+      "torchvision": "0.29.1+cpu",
+      "numpy": "2.4.6",
+      "pillow": "13.0.0",
+      "PyYAML": "6.0.3",
+      "matplotlib": "3.10.8"
+    }
+  },
+  "packages": {
+    "onnx": "1.23.2",
+    "onnxscript": "0.7.2",
+    "onnxruntime": "1.32.0",
+    "fastapi": "0.163.2",
+    "uvicorn": "0.54.0"
+  },
+  "demo": {
+    "file": "Cr_257.bmp",
+    "true_label": "crazing",
+    "label": "crazing",
+    "probabilities": {
+      "crazing": 0.9999876022338867,
+      "inclusion": 3.972625393089402e-07,
+      "patches": 8.089758921414614e-06,
+      "pitted_surface": 9.74902832240332e-07,
+      "rolled_in_scale": 2.3372745090455282e-06,
+      "scratches": 6.4195842242043e-07
+    },
+    "model": "resnet-finetune-noaug"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "dataset": "NEU-DET",
+  "classification_manifest_sha256": "ae518639b58202450b779a270560a9cdf7319f3a526e8cf256d199ed2199b113",
+  "manifest_sha256": "567658b597e7ed0f8f03711bec3646fdf69ae55de699d3316bc4c9137c0e958d",
+  "original_images": 1800,
+  "retained_images": 1799,
+  "exact_duplicates": [
+    {
+      "discarded": "patches_105.jpg",
+      "retained": "patches_101.jpg"
+    }
+  ],
+  "image_class_mapping": {
+    "crazing": "Cr",
+    "inclusion": "In",
+    "patches": "Pa",
+    "pitted_surface": "PS",
+    "rolled-in_scale": "RS",
+    "scratches": "Sc"
+  },
+  "box_class_ids": {
+    "crazing": 0,
+    "inclusion": 1,
+    "patches": 2,
+    "pitted_surface": 3,
+    "rolled_in_scale": 4,
+    "scratches": 5
+  },
+  "max_matching_cls_det_rmse": 2.378849511843908,
+  "coordinate_conversion": "VOC 1-based inclusive to 0-based half-open pixels to normalized xywh",
+  "source_annotations": {
+    "short_xml_filenames": 174,
+    "boxes": 4189,
+    "secondary_class_boxes": 188,
+    "difficult_boxes": 81,
+    "truncated_boxes": 1507
+  },
+  "retained_annotations": {
+    "short_xml_filenames": 174,
+    "boxes": 4186,
+    "secondary_class_boxes": 188,
+    "difficult_boxes": 81,
+    "truncated_boxes": 1504
+  },
+  "image_counts_by_split_and_primary_class": {
+    "train": {
+      "crazing": 210,
+      "inclusion": 210,
+      "patches": 209,
+      "pitted_surface": 210,
+      "rolled_in_scale": 210,
+      "scratches": 210
+    },
+    "val": {
+      "crazing": 45,
+      "inclusion": 45,
+      "patches": 45,
+      "pitted_surface": 45,
+      "rolled_in_scale": 45,
+      "scratches": 45
+    },
+    "test": {
+      "crazing": 45,
+      "inclusion": 45,
+      "patches": 45,
+      "pitted_surface": 45,
+      "rolled_in_scale": 45,
+      "scratches": 45
+    }
+  },
+  "box_counts_by_split_and_box_class": {
+    "train": {
+      "crazing": 483,
+      "inclusion": 691,
+      "patches": 613,
+      "pitted_surface": 300,
+      "rolled_in_scale": 433,
+      "scratches": 382
+    },
+    "val": {
+      "crazing": 107,
+      "inclusion": 170,
+      "patches": 142,
+      "pitted_surface": 68,
+      "rolled_in_scale": 93,
+      "scratches": 90
+    },
+    "test": {
+      "crazing": 99,
+      "inclusion": 150,
+      "patches": 123,
+      "pitted_surface": 64,
+      "rolled_in_scale": 102,
+      "scratches": 76
+    }
+  }
+}

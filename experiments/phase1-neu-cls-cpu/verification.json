@@ -1,0 +1,27 @@
+{
+  "validation_checkpoint_reload_matches": true,
+  "same_seed_repeated_all_epoch_metrics_match": true,
+  "same_seed_repeated_checkpoint_tensors_match": true,
+  "checkpoint_tensors_compared": 20,
+  "checkpoint_sha256": "e7c4d4a71608a04b72ec7d86afb6168a2ce86d59a8ef7f1526fd262d2840865b",
+  "repeat_checkpoint_sha256": "e7c4d4a71608a04b72ec7d86afb6168a2ce86d59a8ef7f1526fd262d2840865b",
+  "checkpoint_size_bytes": 106649,
+  "repeat_training_seconds": 26.96808179999789,
+  "single_image_demo": {
+    "split": "val",
+    "file": "Cr_257.bmp",
+    "true_label": "crazing",
+    "dataset": "neu-cls",
+    "device": "cpu",
+    "epoch": 6,
+    "label": "crazing",
+    "probabilities": {
+      "crazing": 0.9670729041099548,
+      "inclusion": 4.349551545601571e-06,
+      "patches": 0.015370427630841732,
+      "pitted_surface": 0.017270322889089584,
+      "rolled_in_scale": 0.0001752736425260082,
+      "scratches": 0.00010664342698873952
+    }
+  }
+}

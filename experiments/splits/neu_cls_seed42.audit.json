@@ -1,0 +1,67 @@
+{
+  "dataset": "NEU-CLS",
+  "seed": 42,
+  "classes": {
+    "crazing": 0,
+    "inclusion": 1,
+    "patches": 2,
+    "pitted_surface": 3,
+    "rolled_in_scale": 4,
+    "scratches": 5
+  },
+  "target_percentages": {
+    "train": 70,
+    "val": 15,
+    "test": 15
+  },
+  "original_files": 1800,
+  "original_image": {
+    "format": "BMP",
+    "mode": "L",
+    "size": [
+      200,
+      200
+    ]
+  },
+  "unique_images": 1799,
+  "exact_duplicates": [
+    {
+      "kept": "Pa_101.bmp",
+      "discarded": "Pa_105.bmp",
+      "label": "patches"
+    }
+  ],
+  "near_duplicate_screen": {
+    "thumbnail": "32x32 grayscale BOX resize, intensities 0-255",
+    "threshold_rmse": 3.0,
+    "minimum_rmse": 3.2506,
+    "candidate_pairs": []
+  },
+  "counts": {
+    "train": {
+      "crazing": 210,
+      "inclusion": 210,
+      "patches": 209,
+      "pitted_surface": 210,
+      "rolled_in_scale": 210,
+      "scratches": 210
+    },
+    "val": {
+      "crazing": 45,
+      "inclusion": 45,
+      "patches": 45,
+      "pitted_surface": 45,
+      "rolled_in_scale": 45,
+      "scratches": 45
+    },
+    "test": {
+      "crazing": 45,
+      "inclusion": 45,
+      "patches": 45,
+      "pitted_surface": 45,
+      "rolled_in_scale": 45,
+      "scratches": 45
+    }
+  },
+  "manifest_sha256": "ae518639b58202450b779a270560a9cdf7319f3a526e8cf256d199ed2199b113"
+}

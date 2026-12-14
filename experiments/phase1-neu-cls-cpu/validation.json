@@ -1,0 +1,107 @@
+{
+  "dataset": "neu-cls",
+  "split": "val",
+  "epoch": 6,
+  "device": "cpu",
+  "manifest_sha256": "ae518639b58202450b779a270560a9cdf7319f3a526e8cf256d199ed2199b113",
+  "samples": 270,
+  "loss": 0.22459891902075874,
+  "accuracy": 0.9222222222222223,
+  "macro_f1": 0.92245115995116,
+  "per_class": {
+    "crazing": {
+      "precision": 0.9782608695652174,
+      "recall": 1.0,
+      "f1": 0.989010989010989,
+      "support": 45
+    },
+    "inclusion": {
+      "precision": 0.7288135593220338,
+      "recall": 0.9555555555555556,
+      "f1": 0.8269230769230769,
+      "support": 45
+    },
+    "patches": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 45
+    },
+    "pitted_surface": {
+      "precision": 0.9428571428571428,
+      "recall": 0.7333333333333333,
+      "f1": 0.825,
+      "support": 45
+    },
+    "rolled_in_scale": {
+      "precision": 0.9782608695652174,
+      "recall": 1.0,
+      "f1": 0.989010989010989,
+      "support": 45
+    },
+    "scratches": {
+      "precision": 0.9743589743589743,
+      "recall": 0.8444444444444444,
+      "f1": 0.9047619047619048,
+      "support": 45
+    }
+  },
+  "class_names": [
+    "crazing",
+    "inclusion",
+    "patches",
+    "pitted_surface",
+    "rolled_in_scale",
+    "scratches"
+  ],
+  "confusion_matrix": [
+    [
+      45,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      43,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      45,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      9,
+      0,
+      33,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      45,
+      0
+    ],
+    [
+      0,
+      7,
+      0,
+      0,
+      0,
+      38
+    ]
+  ]
+}

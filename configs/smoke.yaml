@@ -1,0 +1,12 @@
+seed: 42
+device: cpu
+cpu_threads: 2
+num_workers: 0
+deterministic: true
+image_size: 32
+augment: false
+dropout: 0.15
+batch_size: 12
+epochs: 2
+learning_rate: 0.001
+weight_decay: 0.0001

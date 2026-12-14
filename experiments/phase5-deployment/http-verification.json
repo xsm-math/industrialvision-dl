@@ -1,0 +1,29 @@
+{
+  "transport": "real loopback HTTP via uvicorn",
+  "host": "127.0.0.1",
+  "health_status": 200,
+  "health": {
+    "status": "ready",
+    "model": "resnet-finetune-noaug",
+    "backend": "onnxruntime-cpu"
+  },
+  "prediction_status": 200,
+  "sample": "Cr_257.bmp",
+  "prediction": {
+    "label": "crazing",
+    "probabilities": {
+      "crazing": 0.9999876022338867,
+      "inclusion": 3.972625393089402e-07,
+      "patches": 8.089758921414614e-06,
+      "pitted_surface": 9.74902832240332e-07,
+      "rolled_in_scale": 2.3372745090455282e-06,
+      "scratches": 6.4195842242043e-07
+    },
+    "model": "resnet-finetune-noaug"
+  },
+  "invalid_image_status": 422,
+  "oversize_status": 413,
+  "docs_status": 200,
+  "openapi_status": 200,
+  "server_stopped": true
+}

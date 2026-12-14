@@ -1,0 +1,14 @@
+weights: data/pretrained/yolo11n.pt
+epochs: 32
+imgsz: 224
+batch: 16
+workers: 0
+seed: 42
+patience: 8
+deterministic: true
+amp: false
+optimizer: AdamW
+lr0: 0.002
+lrf: 0.10
+weight_decay: 0.0005
+close_mosaic: 5

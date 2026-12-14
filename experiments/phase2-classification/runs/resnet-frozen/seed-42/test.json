@@ -1,0 +1,109 @@
+{
+  "dataset": "neu-cls",
+  "split": "test",
+  "epoch": 14,
+  "architecture": "resnet18_frozen",
+  "checkpoint_sha256": "f03257a2d0a804cecfc4d67e400cf34a8f1fe415ce9d0de52043df59d396e8e3",
+  "device": "cpu",
+  "manifest_sha256": "ae518639b58202450b779a270560a9cdf7319f3a526e8cf256d199ed2199b113",
+  "samples": 270,
+  "loss": 0.07813811572096138,
+  "accuracy": 0.9777777777777777,
+  "macro_f1": 0.977772288776197,
+  "per_class": {
+    "crazing": {
+      "precision": 0.9574468085106383,
+      "recall": 1.0,
+      "f1": 0.9782608695652174,
+      "support": 45
+    },
+    "inclusion": {
+      "precision": 0.9565217391304348,
+      "recall": 0.9777777777777777,
+      "f1": 0.967032967032967,
+      "support": 45
+    },
+    "patches": {
+      "precision": 0.9782608695652174,
+      "recall": 1.0,
+      "f1": 0.989010989010989,
+      "support": 45
+    },
+    "pitted_surface": {
+      "precision": 0.9772727272727273,
+      "recall": 0.9555555555555556,
+      "f1": 0.9662921348314607,
+      "support": 45
+    },
+    "rolled_in_scale": {
+      "precision": 1.0,
+      "recall": 0.9777777777777777,
+      "f1": 0.9887640449438202,
+      "support": 45
+    },
+    "scratches": {
+      "precision": 1.0,
+      "recall": 0.9555555555555556,
+      "f1": 0.9772727272727273,
+      "support": 45
+    }
+  },
+  "class_names": [
+    "crazing",
+    "inclusion",
+    "patches",
+    "pitted_surface",
+    "rolled_in_scale",
+    "scratches"
+  ],
+  "confusion_matrix": [
+    [
+      45,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      44,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      45,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      43,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      44,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      0,
+      43
+    ]
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "dataset": "neu-cls",
+  "selected_variant": "resnet-finetune-noaug",
+  "architecture": "resnet18_finetune",
+  "seed": 42,
+  "epoch": 7,
+  "classes": [
+    "crazing",
+    "inclusion",
+    "patches",
+    "pitted_surface",
+    "rolled_in_scale",
+    "scratches"
+  ],
+  "image_size": 96,
+  "channels": 3,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "checkpoint_sha256": "6299c94b76841c47e4a584328abf916f8502516a1704244f385c4be823404768",
+  "model_sha256": "ef372e5f0d156b070f08fe1980bcdf96123a34fe4854e8c9fb6840b3886cc204",
+  "manifest_sha256": "ae518639b58202450b779a270560a9cdf7319f3a526e8cf256d199ed2199b113",
+  "onnx_bytes": 44804727,
+  "pytorch_checkpoint_bytes": 44788043,
+  "opsets": {
+    "ai.onnx": 18
+  }
+}
